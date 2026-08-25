@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="head">
+        <div class="head_info">
+          <h1>Настройки профиля</h1>
+          <p>Управление аккаунтом и персональными параметрами.</p>
+        </div>
+        <div class="head_btn">
+          <button type="button" class="save"><span>Сохранить</span></button>
+        </div>
+      </div>
+      <ul>
+        <li>
+          <button class="profil" type="button">
+            <span class="profil_text">Профиль</span>
+          </button>
+        </li>
+        <li>
+          <button class="not_profil" type="button">
+            <span class="not_profil_text">Безопасность</span>
+          </button>
+        </li>
+        <li>
+          <button class="not_profil" type="button">
+            <span class="not_profil_text">Уведомления</span>
+          </button>
+        </li>
+        <li>
+          <button class="not_profil" type="button">
+            <span class="not_profil_text">Удаление</span>
+          </button>
+        </li>
+      </ul>
+      <div class="personal_data">
+        <h2>Личные данные</h2>
+        <div class="personal_data_info">
+          <label>
+            <h3>Имя</h3>
+            <input type="text" name="user_name" />
+          </label>
+          <label>
+            <h3>Фамилия</h3>
+            <input type="text" name="user_surname" />
+          </label>
+          <label>
+            <h3>E-mail</h3>
+            <input type="text" name="user_email" />
+          </label>
+          <label>
+            <h3>Страна</h3>
+            <select name="country" id="select_county">
+              <option value=""><span>Россия</span></option>
+            </select>
+          </label>
+          <label>
+            <h3>О себе</h3>
+            <textarea name="about_me" id=""></textarea>
+          </label>
+        </div>
+      </div>
+      <div class="bezopasnost">
+        <h2>Безопасность</h2>
+        <div class="bezopasnost_info">
+          <label>
+            <h3>Новый пароль</h3>
+            <input type="password" name="User_password" />
+          </label>
+          <label>
+            <h3>Повторите пароль</h3>
+            <input type="password" name="User_password_repeat" />
+          </label>
+        </div>
+      </div>
+      <div class="uved">
+        <h2>Уведомления</h2>
+        <ul>
+          <label class="list">
+            <input type="checkbox" name="email_uved" class="check" />
+            <h3>E-mail уведомления</h3>
+          </label>
+          <label class="list">
+            <input type="checkbox" name="push_uved" class="check" />
+            <h3>Push уведомления</h3>
+          </label>
+          <label class="list">
+            <input type="checkbox" name="all_uved" class="check" />
+            <h3>Все события</h3>
+          </label>
+          <label class="list">
+            <input type="checkbox" name="not_all_uved" class="check" />
+            <h3>Только важные</h3>
+          </label>
+        </ul>
+      </div>
+      <div class="broke">
+        <h2>Удаление аккаунта</h2>
+        <div class="broke_info">
+          <span>Удаление аккаунта без возможности восстановления.</span>
+          <button type="button" class="red_btn">
+            <span>Удалить аккаунт</span>
+          </button>
+        </div>
+      </div>
+      <div class="end">
+        <button class="end1" type="button"><span>Отмена</span></button>
+        <button class="end2" type="button">
+          <span>Сохранить изменения</span>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
